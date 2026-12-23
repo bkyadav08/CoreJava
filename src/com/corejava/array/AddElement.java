@@ -1,8 +1,0 @@
-package com.corejava.array;
-
-import java.util.List;
-import java.util.ArrayList;
-
-public class AddElement {
-
-}
